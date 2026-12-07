@@ -7,7 +7,7 @@
   @apply grid gap-3;
   /* No breakpoint: tracks shrink instead of overflowing, so no width band can clip
      the last column (#projects only gets 85% of the 1100px layout). */
-  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr));
 }
 
 .projects-card {
