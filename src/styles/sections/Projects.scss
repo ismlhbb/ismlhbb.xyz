@@ -5,15 +5,9 @@
 
 .projects-grid {
   @apply grid gap-3;
-  grid-template-columns: repeat(3, minmax(300px, 1fr));
-}
-
-/* 1200px, not 1080px: 3 fixed tracks need 924px but #projects only gets 85%
-   of the 1100px layout, so anything narrower used to clip the third column. */
-@media (max-width: 1200px) {
-  .projects-grid {
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-  }
+  /* No breakpoint: tracks shrink instead of overflowing, so no width band can clip
+     the last column (#projects only gets 85% of the 1100px layout). */
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
 }
 
 .projects-card {
