@@ -31,8 +31,10 @@ import {
   SiReacttable,
   SiRedux,
   SiSass,
+  SiSqlite,
   SiStyledcomponents,
   SiTailwindcss,
+  SiTelegram,
   SiTypescript,
   SiUmami,
   SiVerdaccio,
@@ -131,6 +133,27 @@ export const experienceItems = {
 
 // Projects
 export const projectData = {
+  IDTV: {
+    desc: `An ad-free live TV web app for 129 Indonesian channels and 24 radio stations, designed for Android TV. Every stream goes through the app's own relay, so CORS, mixed content and hotlink protection stop being a problem, and channels with mirror URLs fail over automatically.`,
+    techStack: 'react, typescript, vite, reactQuery, nodejs',
+    link: '',
+    open: 'https://tv.ismlhbb.xyz',
+    active: true,
+  },
+  Jalurin: {
+    desc: `KRL train schedules plus a trip planner that runs entirely in the browser: it finds a route between two stations and adds the Transjakarta BRT leg whenever the trip needs a transfer, using the official GTFS feed.`,
+    techStack: 'typescript, react, vite, swr, tailwindcss',
+    link: 'https://github.com/ismlhbb/jalurin',
+    open: 'https://jalurin.ismlhbb.xyz',
+    active: true,
+  },
+  Filebay: {
+    desc: `A private file library — folders, upload, search and revocable share links — where the bytes live in a private Telegram channel and this app is the only thing that can read them. Files above the Telegram cap are split into parts and streamed back as one download.`,
+    techStack: 'typescript, nodejs, sqlite, telegram',
+    link: '',
+    open: 'https://filebay.ismlhbb.xyz',
+    active: true,
+  },
   DocSign: {
     desc: `A dashboard web application that serves as an internal platform for digitally signing documents.`,
     techStack: 'react, typescript, redux, chakraui',
@@ -400,6 +423,14 @@ export const techList = {
   umami: {
     icon: SiUmami,
     name: 'Umami',
+  },
+  sqlite: {
+    icon: SiSqlite,
+    name: 'SQLite',
+  },
+  telegram: {
+    icon: SiTelegram,
+    name: 'Telegram MTProto',
   },
   reactQuery: {
     icon: SiReactquery,
